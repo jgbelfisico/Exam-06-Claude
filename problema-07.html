@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Problema 07 | Examen 06</title>
+  <meta name="description" content="Problema 07 | Examen 06" />
+  <meta name="generator" content="bookdown 0.47 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Problema 07 | Examen 06" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Problema 07 | Examen 06" />
+  
+  
+  
+
+<meta name="author" content="John Rodríguez" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="problema-06.html"/>
+<link rel="next" href="problema-08.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html#section" id="toc-section"></a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html"><i class="fa fa-check"></i>Problema 01</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#enunciado"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#marco-conceptual"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#datos-y-supuestos"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#estrategia-de-soluci%C3%B3n"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#soluci%C3%B3n-paso-a-paso"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-1-obtener-a_50-por-recursi%C3%B3n"><i class="fa fa-check"></i>Paso 1 — Obtener <span class="math inline">\(A_{50}\)</span> por recursión</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-2-obtener-ddot-a_50"><i class="fa fa-check"></i>Paso 2 — Obtener <span class="math inline">\(\ddot a_{50}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-3-calcular-la-prima-est%C3%A1ndar-p"><i class="fa fa-check"></i>Paso 3 — Calcular la prima estándar <span class="math inline">\(P\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-4-recalcular-el-seguro-de-la-vida-impedida-a_50"><i class="fa fa-check"></i>Paso 4 — Recalcular el seguro de la vida impedida, <span class="math inline">\(A&#39;_{50}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-5-recalcular-la-anualidad-de-la-vida-impedida-ddot-a_50"><i class="fa fa-check"></i>Paso 5 — Recalcular la anualidad de la vida impedida, <span class="math inline">\(\ddot a&#39;_{50}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-6-calcular-e_0l-con-la-prima-est%C3%A1ndar"><i class="fa fa-check"></i>Paso 6 — Calcular <span class="math inline">\(E[{}_0L]\)</span> con la prima <strong>estándar</strong></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#verificaci%C3%B3n-e-interpretaci%C3%B3n"><i class="fa fa-check"></i>6. Verificación e interpretación</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#conexi%C3%B3n-conceptual"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#errores-comunes"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#respuesta-final"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html"><i class="fa fa-check"></i>Problema 02</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#enunciado-1"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-1"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#marco-conceptual-1"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#datos-y-supuestos-1"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#estrategia-de-soluci%C3%B3n-1"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#soluci%C3%B3n-paso-a-paso-detallada"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-1-ecuaci%C3%B3n-de-equivalencia-en-la-emisi%C3%B3n"><i class="fa fa-check"></i>Paso 1 — Ecuación de equivalencia en la emisión</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-2-condici%C3%B3n-de-reserva-prospectiva-_20v-0"><i class="fa fa-check"></i>Paso 2 — Condición de reserva prospectiva <span class="math inline">\(\,_{20}V = 0\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-3-sustituir-2-en-1-y-despejar-w"><i class="fa fa-check"></i>Paso 3 — Sustituir (2) en (1) y despejar <span class="math inline">\(W\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#conexi%C3%B3n-conceptual-1"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#respuesta-final-1"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html"><i class="fa fa-check"></i>Problema 03</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#enunciado-2"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-2"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#marco-conceptual-2"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#datos-y-supuestos-2"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#estrategia-de-soluci%C3%B3n-2"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#soluci%C3%B3n-paso-a-paso-1"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#paso-1-recuperar-p_x2-a-partir-de-iii-y-iv"><i class="fa fa-check"></i>Paso 1 — Recuperar <span class="math inline">\(p_{x+2}\)</span> a partir de (iii) y (iv)</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#paso-2-construir-_2p_x1"><i class="fa fa-check"></i>Paso 2 — Construir <span class="math inline">\({}_2p_{x+1}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#paso-3-obtener-_2q_x1"><i class="fa fa-check"></i>Paso 3 — Obtener <span class="math inline">\({}_2q_{x+1}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#paso-4-aplicar-el-factor-de-diferimiento-y-cerrar"><i class="fa fa-check"></i>Paso 4 — Aplicar el factor de diferimiento y cerrar</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-1"><i class="fa fa-check"></i>6. Verificación e interpretación</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#conexi%C3%B3n-conceptual-2"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#errores-comunes-1"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#respuesta-final-2"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html"><i class="fa fa-check"></i>Problema 04</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#enunciado-3"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-3"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#marco-conceptual-3"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#datos-y-supuestos-3"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#estrategia-de-soluci%C3%B3n-3"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#soluci%C3%B3n-paso-a-paso-2"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-1-plantear-la-identidad-de-paridad"><i class="fa fa-check"></i>Paso 1 — Plantear la identidad de paridad</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-2-calcular-el-lado-izquierdo-c---p"><i class="fa fa-check"></i>Paso 2 — Calcular el lado izquierdo <span class="math inline">\(c - p\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-3-sustituir-en-la-paridad-y-aislar-el-t%C3%A9rmino-con-k"><i class="fa fa-check"></i>Paso 3 — Sustituir en la paridad y aislar el término con <span class="math inline">\(K\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-4-despejar-k-deshacer-el-descuento"><i class="fa fa-check"></i>Paso 4 — Despejar <span class="math inline">\(K\)</span> (deshacer el descuento)</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-1"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#conexi%C3%B3n-conceptual-3"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#errores-comunes-2"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#respuesta-final-3"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html"><i class="fa fa-check"></i>Problema 05</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#enunciado-4"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-4"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#marco-conceptual-4"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#datos-y-supuestos-4"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#estrategia-de-soluci%C3%B3n-4"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#soluci%C3%B3n-paso-a-paso-detallada-1"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-1-calcular-d_1"><i class="fa fa-check"></i>Paso 1 — Calcular <span class="math inline">\(d_1\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-2-calcular-d_2"><i class="fa fa-check"></i>Paso 2 — Calcular <span class="math inline">\(d_2\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-3-leer-las-probabilidades-normales"><i class="fa fa-check"></i>Paso 3 — Leer las probabilidades normales</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-4-descontar-el-strike-y-armar-el-precio-unitario"><i class="fa fa-check"></i>Paso 4 — Descontar el strike y armar el precio unitario</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-5-escalar-a-100-opciones"><i class="fa fa-check"></i>Paso 5 — Escalar a 100 opciones</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-2"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#conexi%C3%B3n-conceptual-4"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#errores-comunes-con-el-porqu%C3%A9"><i class="fa fa-check"></i>8. Errores comunes (con el porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#respuesta-final-4"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html"><i class="fa fa-check"></i>Problema 06</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#enunciado-5"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-5"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#marco-conceptual-5"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#datos-y-supuestos-5"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#estrategia-de-soluci%C3%B3n-5"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#soluci%C3%B3n-paso-a-paso-detallada-2"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-1-plantear-la-recursi%C3%B3n-e-insertar-el-dotal-puro"><i class="fa fa-check"></i>Paso 1 — Plantear la recursión e insertar el dotal puro</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-2-despejar-vq_60"><i class="fa fa-check"></i>Paso 2 — Despejar <span class="math inline">\(v\,q_{60}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-3-recuperar-el-factor-de-descuento-v"><i class="fa fa-check"></i>Paso 3 — Recuperar el factor de descuento <span class="math inline">\(v\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-4-aislar-q_60"><i class="fa fa-check"></i>Paso 4 — Aislar <span class="math inline">\(q_{60}\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-3"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#conexi%C3%B3n-conceptual-5"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-1"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#respuesta-final-5"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html"><i class="fa fa-check"></i>Problema 07</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#enunciado-6"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-6"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#marco-conceptual-6"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#datos-y-supuestos-6"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#estrategia-de-soluci%C3%B3n-6"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#soluci%C3%B3n-paso-a-paso-detallada-3"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-1-probabilidades-de-supervivencia-_kp_x"><i class="fa fa-check"></i>Paso 1 — Probabilidades de supervivencia <span class="math inline">\({}_kp_x\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-2-funci%C3%B3n-de-masa-de-ymink_x3"><i class="fa fa-check"></i>Paso 2 — Función de masa de <span class="math inline">\(Y=\min[K_x,3]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-3-primer-momento-ey"><i class="fa fa-check"></i>Paso 3 — Primer momento <span class="math inline">\(E[Y]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-4-segundo-momento-ey2"><i class="fa fa-check"></i>Paso 4 — Segundo momento <span class="math inline">\(E[Y^2]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-5-varianza"><i class="fa fa-check"></i>Paso 5 — Varianza</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-4"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#conexi%C3%B3n-conceptual-6"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-2"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#respuesta-final-6"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html"><i class="fa fa-check"></i>Problema 08</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#enunciado-7"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-7"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#marco-conceptual-7"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#datos-y-supuestos-7"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#estrategia-de-soluci%C3%B3n-7"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#soluci%C3%B3n-paso-a-paso-3"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-1-obtener-ddota_46-a-partir-de-ddota_45"><i class="fa fa-check"></i>Paso 1 — Obtener <span class="math inline">\(\ddot{a}_{46}\)</span> a partir de <span class="math inline">\(\ddot{a}_{45}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-2-despejar-ddota_65-de-la-reserva-conocida-_20vfpt"><i class="fa fa-check"></i>Paso 2 — Despejar <span class="math inline">\(\ddot{a}_{65}\)</span> de la reserva conocida <span class="math inline">\({}_{20}V^{FPT}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-3-avanzar-de-ddota_65-a-ddota_66"><i class="fa fa-check"></i>Paso 3 — Avanzar de <span class="math inline">\(\ddot{a}_{65}\)</span> a <span class="math inline">\(\ddot{a}_{66}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-4-calcular-_21vfpt"><i class="fa fa-check"></i>Paso 4 — Calcular <span class="math inline">\({}_{21}V^{FPT}\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-2"><i class="fa fa-check"></i>6. Verificación e interpretación</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#conexi%C3%B3n-conceptual-7"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#errores-comunes-3"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#respuesta-final-7"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html"><i class="fa fa-check"></i>Problema 09</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#enunciado-8"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-8"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#marco-conceptual-8"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#datos-y-supuestos-8"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#estrategia-de-soluci%C3%B3n-8"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#soluci%C3%B3n-paso-a-paso-detallada-4"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-1-expresar-la-mortalidad-diferida-como-diferencia-de-supervivencias"><i class="fa fa-check"></i>Paso 1 — Expresar la mortalidad diferida como diferencia de supervivencias</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-2-derivar-la-f%C3%B3rmula-maestra-para-la-supervivencia-modificada"><i class="fa fa-check"></i>Paso 2 — Derivar la fórmula maestra para la supervivencia modificada</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-3-leer-las-supervivencias-base-de-la-sult"><i class="fa fa-check"></i>Paso 3 — Leer las supervivencias base de la SULT</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-4-aplicar-la-f%C3%B3rmula-maestra-a-t1"><i class="fa fa-check"></i>Paso 4 — Aplicar la fórmula maestra a <span class="math inline">\(t=1\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-5-aplicar-la-f%C3%B3rmula-maestra-a-t2"><i class="fa fa-check"></i>Paso 5 — Aplicar la fórmula maestra a <span class="math inline">\(t=2\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-6-combinar-y-escalar"><i class="fa fa-check"></i>Paso 6 — Combinar y escalar</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-5"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#conexi%C3%B3n-conceptual-8"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#errores-comunes-con-el-porqu%C3%A9-1"><i class="fa fa-check"></i>8. Errores comunes (con el porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#respuesta-final-8"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html"><i class="fa fa-check"></i>Problema 10</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#enunciado-9"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-9"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#marco-conceptual-9"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#datos-y-supuestos-9"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#estrategia-de-soluci%C3%B3n-9"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#soluci%C3%B3n-paso-a-paso-detallada-5"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#paso-1-escribir-el-factor-de-verosimilitud-de-un-dato-truncado"><i class="fa fa-check"></i>Paso 1 — Escribir el factor de verosimilitud de un dato truncado</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#paso-2-verosimilitud-conjunta-de-las-5-observaciones"><i class="fa fa-check"></i>Paso 2 — Verosimilitud conjunta de las 5 observaciones</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#paso-3-log-verosimilitud"><i class="fa fa-check"></i>Paso 3 — Log-verosimilitud</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#paso-4-condici%C3%B3n-de-primer-orden-y-despeje"><i class="fa fa-check"></i>Paso 4 — Condición de primer orden y despeje</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#paso-5-de-hattheta-a-la-media-pedida"><i class="fa fa-check"></i>Paso 5 — De <span class="math inline">\(\hat\theta\)</span> a la media pedida</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-6"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#conexi%C3%B3n-conceptual-9"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-3"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#respuesta-final-9"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html"><i class="fa fa-check"></i>Problema 11</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#enunciado-10"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-10"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#marco-conceptual-10"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#datos-y-supuestos-10"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#estrategia-de-soluci%C3%B3n-10"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#soluci%C3%B3n-paso-a-paso-4"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-1-epv-de-beneficios-en-t0"><i class="fa fa-check"></i>Paso 1 — EPV de beneficios en <span class="math inline">\(t=0\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-2-epv-de-las-primas-anualidad-temporal"><i class="fa fa-check"></i>Paso 2 — EPV de las primas (anualidad temporal)</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-3-prima-neta-por-equivalencia"><i class="fa fa-check"></i>Paso 3 — Prima neta por equivalencia</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-4-reserva-_1v-por-recursi%C3%B3n-antes-de-la-prima"><i class="fa fa-check"></i>Paso 4 — Reserva <span class="math inline">\({}_1V\)</span> por recursión (antes de la prima)</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-5-valor-pedido-despu%C3%A9s-de-pagar-la-prima"><i class="fa fa-check"></i>Paso 5 — Valor pedido: después de pagar la prima</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-3"><i class="fa fa-check"></i>6. Verificación e interpretación</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#conexi%C3%B3n-conceptual-10"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#errores-comunes-4"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#respuesta-final-10"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html"><i class="fa fa-check"></i>Problema 12</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#enunciado-11"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-11"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#marco-conceptual-11"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#datos-y-supuestos-11"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#estrategia-de-soluci%C3%B3n-11"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#soluci%C3%B3n-paso-a-paso-detallada-6"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#paso-1-extraer-las-probabilidades-de-mortalidad-de-la-tabla"><i class="fa fa-check"></i>Paso 1 — Extraer las probabilidades de mortalidad de la tabla</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#paso-2-calcular-_1v-por-recursi%C3%B3n-hacia-adelante-desde-_0v-0"><i class="fa fa-check"></i>Paso 2 — Calcular <span class="math inline">\(_1V\)</span> por recursión hacia adelante desde <span class="math inline">\(_0V = 0\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#paso-3-fijar-_3v-usando-la-propiedad-del-dotal"><i class="fa fa-check"></i>Paso 3 — Fijar <span class="math inline">\(_3V\)</span> usando la propiedad del dotal</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#paso-4-calcular-_2v-con-la-recursi%C3%B3n-del-%C3%BAltimo-a%C3%B1o-atajo-del-dotal"><i class="fa fa-check"></i>Paso 4 — Calcular <span class="math inline">\(_2V\)</span> con la recursión del último año (atajo del dotal)</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#paso-5-calcular-la-diferencia-pedida"><i class="fa fa-check"></i>Paso 5 — Calcular la diferencia pedida</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-7"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#conexi%C3%B3n-conceptual-11"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-4"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#respuesta-final-11"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html"><i class="fa fa-check"></i>Problema 13</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#enunciado-12"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-12"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#marco-conceptual-12"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#datos-y-supuestos-12"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#estrategia-de-soluci%C3%B3n-12"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#soluci%C3%B3n-paso-a-paso-detallada-7"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-1-leer-las-tasas-select-en-diagonal-y-construir-ell-en-edades-enteras"><i class="fa fa-check"></i>Paso 1 — Leer las tasas select en diagonal y construir <span class="math inline">\(\ell\)</span> en edades enteras</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-2-ell_521.8-por-udd-tramo-lineal"><i class="fa fa-check"></i>Paso 2 — <span class="math inline">\(\ell_{[52]+1.8}\)</span> por <strong>UDD</strong> (tramo lineal)</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-3-ell_522.4-por-fuerza-constante-tramo-geom%C3%A9trico"><i class="fa fa-check"></i>Paso 3 — <span class="math inline">\(\ell_{[52]+2.4}\)</span> por <strong>fuerza constante</strong> (tramo geométrico)</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-4-cociente-final"><i class="fa fa-check"></i>Paso 4 — Cociente final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-8"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#conexi%C3%B3n-conceptual-12"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-5"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#respuesta-final-12"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html"><i class="fa fa-check"></i>Problema 14</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#enunciado-13"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-13"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#marco-conceptual-13"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#datos-y-supuestos-13"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#estrategia-de-soluci%C3%B3n-13"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#soluci%C3%B3n-paso-a-paso-5"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-1-factores-de-inter%C3%A9s"><i class="fa fa-check"></i>Paso 1 — Factores de interés</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-2-valor-presente-de-los-beneficios"><i class="fa fa-check"></i>Paso 2 — Valor presente de los beneficios</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-3-anualidad-cierta-de-3-pagos"><i class="fa fa-check"></i>Paso 3 — Anualidad-cierta de 3 pagos</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-4-valor-presente-de-las-primas"><i class="fa fa-check"></i>Paso 4 — Valor presente de las primas</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-5-valor-presente-de-los-gastos"><i class="fa fa-check"></i>Paso 5 — Valor presente de los gastos</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-6-ensamblar-_0l"><i class="fa fa-check"></i>Paso 6 — Ensamblar <span class="math inline">\({}_0L\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-4"><i class="fa fa-check"></i>6. Verificación e interpretación</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#conexi%C3%B3n-conceptual-13"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#errores-comunes-5"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#respuesta-final-13"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html"><i class="fa fa-check"></i>Problema 15</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#enunciado-14"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-14"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#marco-conceptual-14"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#datos-y-supuestos-14"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#estrategia-de-soluci%C3%B3n-14"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#soluci%C3%B3n-paso-a-paso-detallada-8"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-1-factores-de-becka-3-a%C3%B1os-m%C3%A1s-recientes"><i class="fa fa-check"></i>Paso 1 — Factores de Becka (3 años más recientes)</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-2-cdf-y-%C3%BAltimo-de-becka"><i class="fa fa-check"></i>Paso 2 — CDF y último de Becka</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-3-reserva-de-becka"><i class="fa fa-check"></i>Paso 3 — Reserva de Becka</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-4-factores-de-emily-2-a%C3%B1os-m%C3%A1s-recientes"><i class="fa fa-check"></i>Paso 4 — Factores de Emily (2 años más recientes)</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-5-cdf-y-%C3%BAltimo-de-emily"><i class="fa fa-check"></i>Paso 5 — CDF y último de Emily</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-6-diferencia"><i class="fa fa-check"></i>Paso 6 — Diferencia</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-9"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#conexi%C3%B3n-conceptual-14"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-6"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#respuesta-final-14"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html"><i class="fa fa-check"></i>Problema 16</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#enunciado-15"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-15"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#marco-conceptual-15"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#datos-y-supuestos-15"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#estrategia-de-soluci%C3%B3n-15"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#soluci%C3%B3n-paso-a-paso-detallada-9"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-1-tasa-de-descuento-d"><i class="fa fa-check"></i>Paso 1 — Tasa de descuento <span class="math inline">\(d\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-2-esperanza-de-una-vida-ey"><i class="fa fa-check"></i>Paso 2 — Esperanza de una vida, <span class="math inline">\(E[Y]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-3-varianza-y-desviaci%C3%B3n-de-una-vida"><i class="fa fa-check"></i>Paso 3 — Varianza y desviación de una vida</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-4-agregaci%C3%B3n-a-250-vidas"><i class="fa fa-check"></i>Paso 4 — Agregación a 250 vidas</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-5-percentil-90-v%C3%ADa-aproximaci%C3%B3n-normal"><i class="fa fa-check"></i>Paso 5 — Percentil 90 vía aproximación normal</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-10"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#conexi%C3%B3n-conceptual-15"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#errores-comunes-con-el-porqu%C3%A9-2"><i class="fa fa-check"></i>8. Errores comunes (con el porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#respuesta-final-15"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html"><i class="fa fa-check"></i>Problema 17</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#enunciado-16"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-16"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#marco-conceptual-16"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#datos-y-supuestos-16"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#estrategia-de-soluci%C3%B3n-16"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#soluci%C3%B3n-paso-a-paso-detallada-10"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-1-identificar-la-distribuci%C3%B3n"><i class="fa fa-check"></i>Paso 1 — Identificar la distribución</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-2-aplicar-la-propiedad-de-la-cola-condicional-pareto"><i class="fa fa-check"></i>Paso 2 — Aplicar la propiedad de la cola condicional Pareto</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-3-calcular-la-media-condicional"><i class="fa fa-check"></i>Paso 3 — Calcular la media condicional</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-3-alternativa-integraci%C3%B3n-directa-para-confirmar-el-origen"><i class="fa fa-check"></i>Paso 3′ — (Alternativa) integración directa, para confirmar el origen</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-11"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#conexi%C3%B3n-conceptual-16"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#errores-comunes-con-el-porqu%C3%A9-3"><i class="fa fa-check"></i>8. Errores comunes (con el porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#respuesta-final-16"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html"><i class="fa fa-check"></i>Problema 18</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#enunciado-17"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-17"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#marco-conceptual-17"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#datos-y-supuestos-17"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#estrategia-de-soluci%C3%B3n-17"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#soluci%C3%B3n-paso-a-paso-detallada-11"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#paso-1-despejar-beta-a-partir-de-a"><i class="fa fa-check"></i>Paso 1 — Despejar <span class="math inline">\(\beta\)</span> a partir de <span class="math inline">\(a\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#paso-2-despejar-r-a-partir-de-p_0"><i class="fa fa-check"></i>Paso 2 — Despejar <span class="math inline">\(r\)</span> a partir de <span class="math inline">\(p_0\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#paso-3-construir-b"><i class="fa fa-check"></i>Paso 3 — Construir <span class="math inline">\(b\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#paso-4-aplicar-la-recursi%C3%B3n-para-k3-y-k4"><i class="fa fa-check"></i>Paso 4 — Aplicar la recursión para <span class="math inline">\(k=3\)</span> y <span class="math inline">\(k=4\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#paso-5-encadenar-telescopar-las-ratios"><i class="fa fa-check"></i>Paso 5 — Encadenar (telescopar) las ratios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-12"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#conexi%C3%B3n-conceptual-17"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-7"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-18.html"><a href="problema-18.html#respuesta-final-17"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html"><i class="fa fa-check"></i>Problema 19</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#enunciado-18"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-18"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#marco-conceptual-18"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#datos-y-supuestos-18"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#estrategia-de-soluci%C3%B3n-18"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#soluci%C3%B3n-paso-a-paso-detallada-12"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#paso-1-fijar-la-edad-de-valuaci%C3%B3n-age-rating"><i class="fa fa-check"></i>Paso 1 — Fijar la edad de valuación (age rating)</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#paso-2-leer-los-valores-tabulados-en-x45"><i class="fa fa-check"></i>Paso 2 — Leer los valores tabulados en <span class="math inline">\(x=45\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#paso-3-obtener-el-seguro-temporal-a1_45overline10"><i class="fa fa-check"></i>Paso 3 — Obtener el seguro <strong>temporal</strong> <span class="math inline">\(A^1_{45:\overline{10|}}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#paso-4-epv-de-beneficios"><i class="fa fa-check"></i>Paso 4 — EPV de beneficios</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#paso-5-plantear-la-ecuaci%C3%B3n-de-equivalencia-con-gastos"><i class="fa fa-check"></i>Paso 5 — Plantear la ecuación de equivalencia con gastos</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#paso-6-despejar-p"><i class="fa fa-check"></i>Paso 6 — Despejar <span class="math inline">\(P\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-13"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#conexi%C3%B3n-conceptual-18"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-8"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-19.html"><a href="problema-19.html#respuesta-final-18"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html"><i class="fa fa-check"></i>Problema 20</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#enunciado-19"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-19"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#marco-conceptual-19"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#datos-y-supuestos-19"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#estrategia-de-soluci%C3%B3n-19"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#soluci%C3%B3n-paso-a-paso-detallada-13"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#paso-1-ajustar-la-frecuencia-esperada-modificaci%C3%B3n-i"><i class="fa fa-check"></i>Paso 1 — Ajustar la frecuencia esperada (modificación i)</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#paso-2-probabilidad-de-que-una-p%C3%A9rdida-caiga-por-debajo-del-deducible"><i class="fa fa-check"></i>Paso 2 — Probabilidad de que una pérdida caiga por debajo del deducible</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#paso-3-pago-esperado-por-p%C3%A9rdida-base-per-loss"><i class="fa fa-check"></i>Paso 3 — Pago esperado por pérdida (base per-loss)</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#paso-4-agregado-esperado-tras-ambas-modificaciones"><i class="fa fa-check"></i>Paso 4 — Agregado esperado tras ambas modificaciones</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-14"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#conexi%C3%B3n-conceptual-19"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-9"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-20.html"><a href="problema-20.html#respuesta-final-19"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html"><i class="fa fa-check"></i>Problema 21</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#enunciado-20"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-20"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#marco-conceptual-20"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#datos-y-supuestos-20"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#estrategia-de-soluci%C3%B3n-20"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#soluci%C3%B3n-paso-a-paso-detallada-14"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-15"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#conexi%C3%B3n-conceptual-20"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-10"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-21.html"><a href="problema-21.html#respuesta-final-20"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html"><i class="fa fa-check"></i>Problema 22</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#enunciado-21"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-21"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#marco-conceptual-21"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#datos-y-supuestos-21"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#estrategia-de-soluci%C3%B3n-21"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#soluci%C3%B3n-paso-a-paso-6"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#paso-1-despejar-_ne_x-con-el-par-anual"><i class="fa fa-check"></i>Paso 1 — Despejar <span class="math inline">\({}_nE_x\)</span> con el par anual</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#paso-2-despejar-m-con-el-par-m-thly"><i class="fa fa-check"></i>Paso 2 — Despejar <span class="math inline">\(m\)</span> con el par <span class="math inline">\(m\)</span>-thly</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-16"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#conexi%C3%B3n-conceptual-21"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#errores-comunes-con-el-porqu%C3%A9-4"><i class="fa fa-check"></i>8. Errores comunes (con el porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-22.html"><a href="problema-22.html#respuesta-final-21"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html"><i class="fa fa-check"></i>Problema 23</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#enunciado-22"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-22"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#marco-conceptual-22"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#datos-y-supuestos-22"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#estrategia-de-soluci%C3%B3n-22"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#soluci%C3%B3n-paso-a-paso-detallada-15"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#paso-1-interpretar-la-rama-de-muerte-temprana-t_xle-10"><i class="fa fa-check"></i>Paso 1 — Interpretar la rama de muerte temprana (<span class="math inline">\(T_x\le 10\)</span>)</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#paso-2-interpretar-la-rama-de-supervivencia-t_x10"><i class="fa fa-check"></i>Paso 2 — Interpretar la rama de supervivencia (<span class="math inline">\(T_x&gt;10\)</span>)</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#paso-3-reconocer-el-producto-certain-and-life-de-10-a%C3%B1os"><i class="fa fa-check"></i>Paso 3 — Reconocer el producto: certain-and-life de 10 años</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-17"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#conexi%C3%B3n-conceptual-22"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-11"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-23.html"><a href="problema-23.html#respuesta-final-22"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html"><i class="fa fa-check"></i>Problema 24</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#enunciado-23"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-23"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#marco-conceptual-23"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#datos-y-supuestos-23"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#estrategia-de-soluci%C3%B3n-23"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#soluci%C3%B3n-paso-a-paso-detallada-16"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#paso-1-precios-de-la-acci%C3%B3n-en-t1"><i class="fa fa-check"></i>Paso 1 — Precios de la acción en <span class="math inline">\(t=1\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#paso-2-payoff-de-la-put-en-cada-estado"><i class="fa fa-check"></i>Paso 2 — <em>Payoff</em> de la put en cada estado</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#paso-3-delta-de-la-cartera-replicante"><i class="fa fa-check"></i>Paso 3 — Delta de la cartera replicante</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-18"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#conexi%C3%B3n-conceptual-23"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#errores-comunes-con-el-porqu%C3%A9-5"><i class="fa fa-check"></i>8. Errores comunes (con el porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-24.html"><a href="problema-24.html#respuesta-final-23"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html"><i class="fa fa-check"></i>Problema 25</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#enunciado-24"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-24"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#marco-conceptual-24"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#datos-y-supuestos-24"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#estrategia-de-soluci%C3%B3n-24"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#soluci%C3%B3n-paso-a-paso-detallada-17"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#paso-1-despejar-el-segundo-momento-de-la-severidad-operatornameex2"><i class="fa fa-check"></i>Paso 1 — Despejar el segundo momento de la severidad <span class="math inline">\(\operatorname{E}[X^2]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#paso-2-igualar-con-el-momento-pareto-y-resolver-para-alpha"><i class="fa fa-check"></i>Paso 2 — Igualar con el momento Pareto y resolver para <span class="math inline">\(\alpha\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#paso-3-calcular-la-media-de-la-severidad-operatornameex"><i class="fa fa-check"></i>Paso 3 — Calcular la media de la severidad <span class="math inline">\(\operatorname{E}[X]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#paso-4-calcular-la-media-agregada-operatornamees"><i class="fa fa-check"></i>Paso 4 — Calcular la media agregada <span class="math inline">\(\operatorname{E}[S]\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-19"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#conexi%C3%B3n-conceptual-24"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-12"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-25.html"><a href="problema-25.html#respuesta-final-24"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html"><i class="fa fa-check"></i>Problema 26</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#enunciado-25"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-25"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#marco-conceptual-25"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#datos-y-supuestos-25"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#estrategia-de-soluci%C3%B3n-25"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#soluci%C3%B3n-paso-a-paso-detallada-18"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#paso-1-construir-la-funci%C3%B3n-de-verosimilitud"><i class="fa fa-check"></i>Paso 1 — Construir la función de verosimilitud</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#paso-2-log-verosimilitud"><i class="fa fa-check"></i>Paso 2 — Log-verosimilitud</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#paso-3-derivar-e-igualar-a-cero-ecuaci%C3%B3n-de-score"><i class="fa fa-check"></i>Paso 3 — Derivar e igualar a cero (ecuación de score)</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#paso-4-despejar-hattheta"><i class="fa fa-check"></i>Paso 4 — Despejar <span class="math inline">\(\hat\theta\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-20"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#conexi%C3%B3n-conceptual-25"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#errores-comunes-con-el-porqu%C3%A9-6"><i class="fa fa-check"></i>8. Errores comunes (con el porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-26.html"><a href="problema-26.html#respuesta-final-25"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html"><i class="fa fa-check"></i>Problema 27</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#enunciado-26"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-26"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#marco-conceptual-26"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#datos-y-supuestos-26"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#estrategia-de-soluci%C3%B3n-26"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#soluci%C3%B3n-paso-a-paso-7"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#paso-1-obtener-la-funci%C3%B3n-de-supervivencia-sx"><i class="fa fa-check"></i>Paso 1 — Obtener la función de supervivencia <span class="math inline">\(S(x)\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#paso-2-plantear-la-integral-del-valor-esperado-limitado"><i class="fa fa-check"></i>Paso 2 — Plantear la integral del valor esperado limitado</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#paso-3-integrar-t%C3%A9rmino-a-t%C3%A9rmino"><i class="fa fa-check"></i>Paso 3 — Integrar término a término</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#paso-4-evaluar-en-los-l%C3%ADmites"><i class="fa fa-check"></i>Paso 4 — Evaluar en los límites</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-21"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#conexi%C3%B3n-conceptual-26"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#errores-comunes-6"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-27.html"><a href="problema-27.html#respuesta-final-26"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html"><i class="fa fa-check"></i>Problema 28</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#enunciado-27"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-27"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#marco-conceptual-27"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#datos-y-supuestos-27"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#estrategia-de-soluci%C3%B3n-27"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#soluci%C3%B3n-paso-a-paso-8"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#paso-1-acumular-el-tri%C3%A1ngulo-incremental"><i class="fa fa-check"></i>Paso 1 — Acumular el triángulo incremental</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#paso-2-factor-f_1-desarrollo-0-to-1"><i class="fa fa-check"></i>Paso 2 — Factor <span class="math inline">\(f_1\)</span> (desarrollo <span class="math inline">\(0 \to 1\)</span>)</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#paso-3-factor-f_2-desarrollo-1-to-2"><i class="fa fa-check"></i>Paso 3 — Factor <span class="math inline">\(f_2\)</span> (desarrollo <span class="math inline">\(1 \to 2\)</span>)</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#paso-4-factor-f_3-desarrollo-2-to-3"><i class="fa fa-check"></i>Paso 4 — Factor <span class="math inline">\(f_3\)</span> (desarrollo <span class="math inline">\(2 \to 3\)</span>)</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#paso-5-factor-f_4-desarrollo-3-to-4"><i class="fa fa-check"></i>Paso 5 — Factor <span class="math inline">\(f_4\)</span> (desarrollo <span class="math inline">\(3 \to 4\)</span>)</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#paso-6-factor-acumulado-a-ultimate-para-2017"><i class="fa fa-check"></i>Paso 6 — Factor acumulado a ultimate para 2017</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-22"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#conexi%C3%B3n-conceptual-27"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#errores-comunes-7"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-28.html"><a href="problema-28.html#respuesta-final-27"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html"><i class="fa fa-check"></i>Problema 29</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#enunciado-28"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-28"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#marco-conceptual-28"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#datos-y-supuestos-28"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#estrategia-de-soluci%C3%B3n-28"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#soluci%C3%B3n-paso-a-paso-9"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#paso-1-traducir-el-evento-no-payment"><i class="fa fa-check"></i>Paso 1 — Traducir el evento “no payment”</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#paso-2-cdf-de-la-mixtura"><i class="fa fa-check"></i>Paso 2 — CDF de la mixtura</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#paso-3-evaluar-cada-cdf-uniforme-en-d"><i class="fa fa-check"></i>Paso 3 — Evaluar cada CDF uniforme en <span class="math inline">\(d\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#paso-4-sustituir-y-llevar-a-denominador-com%C3%BAn"><i class="fa fa-check"></i>Paso 4 — Sustituir y llevar a denominador común</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-5"><i class="fa fa-check"></i>6. Verificación e interpretación</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#conexi%C3%B3n-conceptual-28"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#errores-comunes-8"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-29.html"><a href="problema-29.html#respuesta-final-28"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html"><i class="fa fa-check"></i>Problema 30</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#enunciado-29"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-29"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#marco-conceptual-29"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#datos-y-supuestos-29"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#estrategia-de-soluci%C3%B3n-29"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#soluci%C3%B3n-paso-a-paso-detallada-19"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#paso-1-calcular-la-fuerza-de-inter%C3%A9s-delta"><i class="fa fa-check"></i>Paso 1 — Calcular la fuerza de interés <span class="math inline">\(\delta\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#paso-2-convertir-bara_36-a-a_36-puente-udd"><i class="fa fa-check"></i>Paso 2 — Convertir <span class="math inline">\(\bar{A}_{36}\)</span> a <span class="math inline">\(A_{36}\)</span> (puente UDD)</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#paso-3-recursi%C3%B3n-hacia-atr%C3%A1s-de-a_36-a-a_35"><i class="fa fa-check"></i>Paso 3 — Recursión hacia atrás: de <span class="math inline">\(A_{36}\)</span> a <span class="math inline">\(A_{35}\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-23"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#conexi%C3%B3n-conceptual-29"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-13"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-30.html"><a href="problema-30.html#respuesta-final-29"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html"><i class="fa fa-check"></i>Problema 31</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#enunciado-30"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-30"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#marco-conceptual-30"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#datos-y-supuestos-30"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#estrategia-de-soluci%C3%B3n-30"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#soluci%C3%B3n-paso-a-paso-detallada-20"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#paso-1-escribir-la-densidad-con-los-par%C3%A1metros-conocidos"><i class="fa fa-check"></i>Paso 1 — Escribir la densidad con los parámetros conocidos</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#paso-2-construir-la-verosimilitud"><i class="fa fa-check"></i>Paso 2 — Construir la verosimilitud</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#paso-3-log-verosimilitud-1"><i class="fa fa-check"></i>Paso 3 — Log-verosimilitud</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#paso-4-condici%C3%B3n-de-primer-orden-y-despeje-1"><i class="fa fa-check"></i>Paso 4 — Condición de primer orden y despeje</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-24"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#conexi%C3%B3n-conceptual-30"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-14"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-31.html"><a href="problema-31.html#respuesta-final-30"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html"><i class="fa fa-check"></i>Problema 32</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#enunciado-31"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-31"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#marco-conceptual-31"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#datos-y-supuestos-31"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#estrategia-de-soluci%C3%B3n-31"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#soluci%C3%B3n-paso-a-paso-detallada-21"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-25"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#conexi%C3%B3n-conceptual-31"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-15"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-32.html"><a href="problema-32.html#respuesta-final-31"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html"><i class="fa fa-check"></i>Problema 33</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#enunciado-32"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-32"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#marco-conceptual-32"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#datos-y-supuestos-32"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#estrategia-de-soluci%C3%B3n-32"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#soluci%C3%B3n-paso-a-paso-10"><i class="fa fa-check"></i>5. Solución paso a paso</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#paso-1-hallar-mathrmvar_0.90x"><i class="fa fa-check"></i>Paso 1 — Hallar <span class="math inline">\(\mathrm{VaR}_{0.90}(X)\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#paso-2-identificar-la-distribuci%C3%B3n-de-la-cola"><i class="fa fa-check"></i>Paso 2 — Identificar la distribución de la cola</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#paso-3-calcular-el-tvar-como-media-de-esa-uniforme"><i class="fa fa-check"></i>Paso 3 — Calcular el TVaR como media de esa uniforme</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#paso-4-despejar-theta"><i class="fa fa-check"></i>Paso 4 — Despejar <span class="math inline">\(\theta\)</span></a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-26"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#conexi%C3%B3n-conceptual-32"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#errores-comunes-9"><i class="fa fa-check"></i>8. Errores comunes</a></li>
+<li class="chapter" data-level="" data-path="problema-33.html"><a href="problema-33.html#respuesta-final-32"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html"><i class="fa fa-check"></i>Problema 34</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#enunciado-33"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-33"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#marco-conceptual-33"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#datos-y-supuestos-33"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#estrategia-de-soluci%C3%B3n-33"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#soluci%C3%B3n-paso-a-paso-detallada-22"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#paso-1-p%C3%B3liza-a-efectiva-1-jul-2014"><i class="fa fa-check"></i>Paso 1 — Póliza A (efectiva 1-Jul-2014)</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#paso-2-p%C3%B3liza-b-efectiva-1-oct-2014"><i class="fa fa-check"></i>Paso 2 — Póliza B (efectiva 1-Oct-2014)</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#paso-3-p%C3%B3liza-c-efectiva-1-ene-2015"><i class="fa fa-check"></i>Paso 3 — Póliza C (efectiva 1-Ene-2015)</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#paso-4-p%C3%B3liza-d-efectiva-1-jul-2015-cancelada-31-mar-2016"><i class="fa fa-check"></i>Paso 4 — Póliza D (efectiva 1-Jul-2015, cancelada 31-Mar-2016)</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#paso-5-suma-total"><i class="fa fa-check"></i>Paso 5 — Suma total</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-27"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#conexi%C3%B3n-conceptual-33"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-16"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-34.html"><a href="problema-34.html#respuesta-final-33"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Examen 06</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="problema-07" class="section level1 hasAnchor">
+<h1>Problema 07<a href="problema-07.html#problema-07" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<hr />
+
+<div id="enunciado-6" class="section level2 hasAnchor">
+<h2>0. Enunciado<a href="problema-07.html#enunciado-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>For <span class="math inline">\((x)\)</span>, you are given:</strong></p>
+<ul>
+<li><span class="math inline">\(K_x\)</span> is the curtate future lifetime random variable.<br />
+</li>
+<li><span class="math inline">\(q_{x+k} = 0.1(k+1),\ \ k = 0, 1, 2, \ldots, 9\)</span></li>
+</ul>
+<p><strong>Calculate <span class="math inline">\(\operatorname{Var}\left[\min[K_x, 3]\right]\)</span>.</strong></p>
+<ul>
+<li><strong>A)</strong> 0.80<br />
+</li>
+<li><strong>B)</strong> 1.07<br />
+</li>
+<li><strong>C)</strong> 1.20<br />
+</li>
+<li><strong>D)</strong> 2.12<br />
+</li>
+<li><strong>E)</strong> 5.58</li>
+</ul>
+<hr />
+</div>
+<div id="qué-se-está-evaluando-alineación-soa-6" class="section level2 hasAnchor">
+<h2>1. Qué se está evaluando (alineación SOA)<a href="problema-07.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Topic 8 — Mortality Models.</strong> Los Learning Outcomes que aplican directamente son:</p>
+<ul>
+<li><strong>8(b)</strong>: <em>“Given a parametric survival model, calculate survival and mortality probabilities … and moments of the curtate … future lifetime random variable.”</em> — Es exactamente lo que pide el problema: nos dan un modelo de mortalidad (las <span class="math inline">\(q_{x+k}\)</span>) y nos piden un <strong>momento</strong> (la varianza) de una función del <strong>tiempo de vida futura curtate</strong> <span class="math inline">\(K_x\)</span>.<br />
+</li>
+<li><strong>8(c)</strong>: <em>“Identify and apply standard actuarial notation for future lifetime distributions and moments.”</em> — El uso de <span class="math inline">\(K_x\)</span>, <span class="math inline">\({}_kp_x\)</span>, <span class="math inline">\({}_{k|}q_x\)</span> es central.</li>
+</ul>
+<p><strong>Señales del enunciado que lo confirman:</strong> aparece explícitamente <span class="math inline">\(K_x\)</span> (variable curtate), se define la mortalidad año a año mediante <span class="math inline">\(q_{x+k}\)</span>, y se pide <span class="math inline">\(\operatorname{Var}\)</span> de una <strong>variable truncada</strong> <span class="math inline">\(\min[K_x,3]\)</span>, que es el patrón clásico de “vida futura curtate limitada”.</p>
+<p><strong>Conceptos previos a dominar:</strong> definición de <span class="math inline">\(K_x=\lfloor T_x\rfloor\)</span>; construcción de <span class="math inline">\({}_kp_x\)</span> a partir de <span class="math inline">\(q\)</span>’s; la función de masa de probabilidad <span class="math inline">\(P(K_x=k)={}_{k|}q_x={}_kp_x\,q_{x+k}\)</span>; y el cálculo de varianza vía <span class="math inline">\(\operatorname{Var}(Y)=E[Y^2]-(E[Y])^2\)</span>.</p>
+<hr />
+</div>
+<div id="marco-conceptual-6" class="section level2 hasAnchor">
+<h2>2. Marco conceptual<a href="problema-07.html#marco-conceptual-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>La variable curtate.</strong> <span class="math inline">\(K_x\)</span> cuenta el <strong>número de años completos</strong> que sobrevive <span class="math inline">\((x)\)</span>: si <span class="math inline">\((x)\)</span> muere entre las edades <span class="math inline">\(x+k\)</span> y <span class="math inline">\(x+k+1\)</span>, entonces <span class="math inline">\(K_x=k\)</span>. Es la parte entera de la vida futura continua <span class="math inline">\(T_x\)</span>, es decir <span class="math inline">\(K_x=\lfloor T_x\rfloor\)</span>. Su masa de probabilidad es<br />
+<span class="math display">\[P(K_x=k)={}_{k|}q_x = {}_kp_x\,q_{x+k},\]</span><br />
+que se lee como <em>“sobrevivir <span class="math inline">\(k\)</span> años y luego morir en el año siguiente”</em>. Aquí <span class="math inline">\({}_kp_x=p_x\,p_{x+1}\cdots p_{x+k-1}\)</span> es la probabilidad de sobrevivir <span class="math inline">\(k\)</span> años, y <span class="math inline">\(q_{x+j}=1-p_{x+j}\)</span> es la mortalidad del año que empieza a la edad <span class="math inline">\(x+j\)</span>.</p>
+<p><strong>La variable truncada <span class="math inline">\(\min[K_x,3]\)</span>.</strong> Tomar <span class="math inline">\(\min[K_x,3]\)</span> “recorta” la vida a lo sumo en 3 años: cualquier persona que viva 3 años o más se contabiliza como <span class="math inline">\(3\)</span>. Financieramente es la variable que subyace a un <strong>beneficio/anualidad temporal a 3 años</strong> — por ejemplo, cuenta cuántos pagos de una anualidad-inmediata temporal se realizan. Su valor esperado es precisamente la <strong>esperanza de vida curtate temporal</strong>:<br />
+<span class="math display">\[E\bigl[\min[K_x,n]\bigr]=e_{x:\overline{n|}}=\sum_{k=1}^{n}{}_kp_x.\]</span><br />
+La intuición de esta suma: <span class="math inline">\(\min[K_x,n]=\sum_{k=1}^{n}\mathbf{1}\{K_x\ge k\}\)</span> (sumar un 1 por cada año completo sobrevivido, hasta <span class="math inline">\(n\)</span>), y <span class="math inline">\(E[\mathbf{1}\{K_x\ge k\}]=P(K_x\ge k)={}_kp_x\)</span>.</p>
+<p><strong>Segundo momento de una variable entera no negativa.</strong> Existe una identidad muy útil. Como <span class="math inline">\(k^2=\sum_{j=1}^{k}(2j-1)\)</span> (la suma de los primeros <span class="math inline">\(k\)</span> impares), para <span class="math inline">\(Y=\min[K_x,n]\)</span> se obtiene<br />
+<span class="math display">\[E\bigl[Y^2\bigr]=\sum_{k=1}^{n}(2k-1)\,{}_kp_x.\]</span><br />
+Es la contraparte “cuadrática” de la fórmula de la esperanza y permite calcular el segundo momento sin construir explícitamente la tabla de probabilidades.</p>
+<p><strong>Dos caminos posibles.</strong> (1) <em>Principios básicos</em>: armar la pmf de <span class="math inline">\(\min[K_x,3]\)</span> y calcular <span class="math inline">\(E[Y]\)</span> y <span class="math inline">\(E[Y^2]\)</span> por suma directa. (2) <em>Fórmulas de sumatorias</em> de <span class="math inline">\({}_kp_x\)</span>. Ambos dan lo mismo; el primero es más transparente para entender y verificar, el segundo es más rápido en examen. Presento los dos.</p>
+<hr />
+</div>
+<div id="datos-y-supuestos-6" class="section level2 hasAnchor">
+<h2>3. Datos y supuestos<a href="problema-07.html#datos-y-supuestos-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<table>
+<thead>
+<tr class="header">
+<th>Símbolo</th>
+<th>Significado</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(q_x=q_{x+0}\)</span></td>
+<td>Mortalidad del 1.er año</td>
+<td><span class="math inline">\(0.1(0+1)=0.1\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(q_{x+1}\)</span></td>
+<td>Mortalidad del 2.º año</td>
+<td><span class="math inline">\(0.1(1+1)=0.2\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(q_{x+2}\)</span></td>
+<td>Mortalidad del 3.er año</td>
+<td><span class="math inline">\(0.1(2+1)=0.3\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(p_x\)</span></td>
+<td>Sobrevivir el 1.er año</td>
+<td><span class="math inline">\(1-0.1=0.9\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(p_{x+1}\)</span></td>
+<td>Sobrevivir el 2.º año</td>
+<td><span class="math inline">\(1-0.2=0.8\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(p_{x+2}\)</span></td>
+<td>Sobrevivir el 3.er año</td>
+<td><span class="math inline">\(1-0.3=0.7\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(Y\)</span></td>
+<td><span class="math inline">\(\min[K_x,3]\)</span> (vida curtate limitada a 3)</td>
+<td>v.a. objetivo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Supuestos:</strong></p>
+<ul>
+<li>Solo se necesitan <span class="math inline">\(q_{x+k}\)</span> para <span class="math inline">\(k=0,1,2\)</span>: como <span class="math inline">\(Y\)</span> está truncada en 3, la mortalidad más allá de la edad <span class="math inline">\(x+3\)</span> (los <span class="math inline">\(q_{x+3},\ldots,q_{x+9}\)</span>) <strong>no afecta</strong> el resultado. Todo lo que ocurre en o después del año 3 se colapsa en el valor “<span class="math inline">\(Y=3\)</span>”. <em>Esto es estándar y correcto: truncar una variable elimina la dependencia de la cola.</em><br />
+</li>
+<li>No se requiere ningún supuesto de edad fraccionaria (UDD, fuerza constante): <span class="math inline">\(K_x\)</span> es <strong>discreta</strong> y trabajamos íntegramente en años enteros, así que no hay interpolación entre edades. <em>Razonable en FAM porque la variable curtate vive por construcción en la retícula de enteros.</em></li>
+</ul>
+<hr />
+</div>
+<div id="estrategia-de-solución-6" class="section level2 hasAnchor">
+<h2>4. Estrategia de solución<a href="problema-07.html#estrategia-de-soluci%C3%B3n-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El plan es calcular <span class="math inline">\(\operatorname{Var}(Y)=E[Y^2]-(E[Y])^2\)</span> con <span class="math inline">\(Y=\min[K_x,3]\)</span>. Primero convierto las <span class="math inline">\(q\)</span>’s en las probabilidades de supervivencia <span class="math inline">\({}_1p_x,{}_2p_x,{}_3p_x\)</span> (multiplicando <span class="math inline">\(p\)</span>’s sucesivas). Con ellas armo la pmf de <span class="math inline">\(Y\)</span> sobre sus únicos valores posibles <span class="math inline">\(\{0,1,2,3\}\)</span>, verifico que las probabilidades suman 1, y calculo los dos primeros momentos por definición. Este es el <strong>Método 1</strong> (principios básicos), el más didáctico y auto-verificable.</p>
+<p>Como control cruzado uso el <strong>Método 2</strong> (fórmulas de sumatorias del formulario): <span class="math inline">\(E[Y]=\sum_{k=1}^{3}{}_kp_x\)</span> y <span class="math inline">\(E[Y^2]=\sum_{k=1}^{3}(2k-1){}_kp_x\)</span>. Elijo presentar ambos porque el Método 1 asegura que entiendo <em>de dónde salen</em> los números, mientras que el Método 2 es el atajo que conviene tener listo para el examen; que coincidan es la mejor validación.</p>
+<p><strong>Recursos usados:</strong> identidades de momentos de la vida curtate del formulario, <span class="math inline">\(\big[\)</span>R1, Formula Sheet: <span class="math inline">\(e_{x:\overline{n|}}=\sum_{k=1}^{n}{}_kp_x\)</span> y <span class="math inline">\(E[K^2]=\sum(2k-1){}_kp_x\big]\)</span>. No se usa la SULT (R2) porque la mortalidad viene dada explícitamente, no por tabla.</p>
+<hr />
+</div>
+<div id="solución-paso-a-paso-detallada-3" class="section level2 hasAnchor">
+<h2>5. Solución paso a paso (detallada)<a href="problema-07.html#soluci%C3%B3n-paso-a-paso-detallada-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="paso-1-probabilidades-de-supervivencia-_kp_x" class="section level3 hasAnchor">
+<h3>Paso 1 — Probabilidades de supervivencia <span class="math inline">\({}_kp_x\)</span><a href="problema-07.html#paso-1-probabilidades-de-supervivencia-_kp_x" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago:</strong> convertir las mortalidades <span class="math inline">\(q\)</span> en supervivencias acumuladas.<br />
+<strong>Por qué:</strong> todas las probabilidades de la pmf y las dos fórmulas de momentos se construyen con <span class="math inline">\({}_kp_x\)</span>.<br />
+<strong>Fórmula:</strong> <span class="math inline">\({}_kp_x=\prod_{j=0}^{k-1}p_{x+j}\)</span>, con <span class="math inline">\(p_{x+j}=1-q_{x+j}\)</span>.<br />
+<strong>Sustitución:</strong><br />
+<span class="math display">\[  
+{}_1p_x = p_x = 0.9,\qquad  
+{}_2p_x = p_x\,p_{x+1}=0.9\times0.8 = 0.72,  
+\]</span><br />
+<span class="math display">\[  
+{}_3p_x = p_x\,p_{x+1}\,p_{x+2}=0.72\times0.7 = 0.504.  
+\]</span><br />
+<strong>Interpretación:</strong> hay 90 % de probabilidad de vivir al menos 1 año, 72 % de vivir al menos 2, y 50.4 % de vivir al menos 3.</p>
+</div>
+<div id="paso-2-función-de-masa-de-ymink_x3" class="section level3 hasAnchor">
+<h3>Paso 2 — Función de masa de <span class="math inline">\(Y=\min[K_x,3]\)</span><a href="problema-07.html#paso-2-funci%C3%B3n-de-masa-de-ymink_x3" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago:</strong> asignar probabilidad a cada valor posible <span class="math inline">\(0,1,2,3\)</span>.<br />
+<strong>Por qué:</strong> <span class="math inline">\(Y\)</span> solo toma esos cuatro valores; los tres primeros vienen de morir exactamente en ese año, el último acumula “vivir 3 o más”.<br />
+<strong>Fórmula:</strong> <span class="math inline">\(P(Y=k)={}_{k|}q_x={}_kp_x\,q_{x+k}\)</span> para <span class="math inline">\(k=0,1,2\)</span>, y <span class="math inline">\(P(Y=3)=P(K_x\ge 3)={}_3p_x\)</span>.<br />
+<strong>Sustitución:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th><span class="math inline">\(k\)</span></th>
+<th><span class="math inline">\(P(Y=k)\)</span></th>
+<th>cálculo</th>
+<th>valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td><span class="math inline">\(q_x\)</span></td>
+<td><span class="math inline">\(0.1\)</span></td>
+<td><span class="math inline">\(0.1\)</span></td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td><span class="math inline">\({}_1p_x\,q_{x+1}\)</span></td>
+<td><span class="math inline">\(0.9\times0.2\)</span></td>
+<td><span class="math inline">\(0.18\)</span></td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td><span class="math inline">\({}_2p_x\,q_{x+2}\)</span></td>
+<td><span class="math inline">\(0.72\times0.3\)</span></td>
+<td><span class="math inline">\(0.216\)</span></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td><span class="math inline">\({}_3p_x\)</span></td>
+<td><span class="math inline">\(0.504\)</span></td>
+<td><span class="math inline">\(0.504\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verificación (control):</strong> <span class="math inline">\(0.1+0.18+0.216+0.504=1.000\)</span> ✓ — la pmf está bien normalizada.<br />
+<strong>Interpretación:</strong> más de la mitad de la masa (0.504) se concentra en el “tope” <span class="math inline">\(Y=3\)</span>, lo que anticipa una media cercana a 2 y una dispersión moderada.</p>
+</div>
+<div id="paso-3-primer-momento-ey" class="section level3 hasAnchor">
+<h3>Paso 3 — Primer momento <span class="math inline">\(E[Y]\)</span><a href="problema-07.html#paso-3-primer-momento-ey" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago:</strong> promediar los valores ponderados por su probabilidad.<br />
+<strong>Por qué:</strong> es el centro de la distribución y se necesita para la varianza (aparece elevado al cuadrado).<br />
+<strong>Fórmula:</strong> <span class="math inline">\(E[Y]=\sum_k k\,P(Y=k)\)</span>.<br />
+<strong>Sustitución y álgebra:</strong><br />
+<span class="math display">\[  
+E[Y]=0(0.1)+1(0.18)+2(0.216)+3(0.504)=0+0.18+0.432+1.512.  
+\]</span><br />
+<span class="math display">\[  
+\boxed{E[Y]=2.124}  
+\]</span><br />
+<strong>Comprobación con el atajo</strong> <span class="math inline">\(\big[\)</span>R1: <span class="math inline">\(e_{x:\overline{3|}}=\sum_{k=1}^{3}{}_kp_x\big]\)</span>:<br />
+<span class="math display">\[  
+E[Y]={}_1p_x+{}_2p_x+{}_3p_x=0.9+0.72+0.504=2.124.\ \checkmark  
+\]</span><br />
+<strong>Interpretación:</strong> en promedio <span class="math inline">\((x)\)</span> “aporta” 2.124 años dentro de la ventana de 3; es la esperanza de vida curtate temporal <span class="math inline">\(e_{x:\overline{3|}}\)</span>.</p>
+</div>
+<div id="paso-4-segundo-momento-ey2" class="section level3 hasAnchor">
+<h3>Paso 4 — Segundo momento <span class="math inline">\(E[Y^2]\)</span><a href="problema-07.html#paso-4-segundo-momento-ey2" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago:</strong> promediar los <strong>cuadrados</strong> de los valores.<br />
+<strong>Por qué:</strong> <span class="math inline">\(\operatorname{Var}(Y)=E[Y^2]-(E[Y])^2\)</span> lo requiere; ojo, es el momento <strong>crudo</strong>, no la varianza.<br />
+<strong>Fórmula:</strong> <span class="math inline">\(E[Y^2]=\sum_k k^2\,P(Y=k)\)</span>.<br />
+<strong>Sustitución y álgebra:</strong><br />
+<span class="math display">\[  
+E[Y^2]=0^2(0.1)+1^2(0.18)+2^2(0.216)+3^2(0.504)=0+0.18+0.864+4.536.  
+\]</span><br />
+<span class="math display">\[  
+\boxed{E[Y^2]=5.58}  
+\]</span><br />
+<strong>Comprobación con el atajo</strong> <span class="math inline">\(\big[\)</span>R1: <span class="math inline">\(E[Y^2]=\sum_{k=1}^{3}(2k-1)\,{}_kp_x\big]\)</span>:<br />
+<span class="math display">\[  
+E[Y^2]=1\cdot{}_1p_x+3\cdot{}_2p_x+5\cdot{}_3p_x=1(0.9)+3(0.72)+5(0.504)=0.9+2.16+2.52=5.58.\ \checkmark  
+\]</span><br />
+<strong>Atajo (por qué funciona):</strong> la identidad <span class="math inline">\(k^2=\sum_{j=1}^{k}(2j-1)\)</span> (suma de impares) reorganiza el doble conteo de modo que el segundo momento se lee directo de las <span class="math inline">\({}_kp_x\)</span>, sin necesidad de la tabla de la pmf.<br />
+<strong>Interpretación:</strong> <span class="math inline">\(5.58\)</span> es una de las opciones (E), lo que la delata como <strong>trampa</strong>: es el segundo momento crudo, no la varianza.</p>
+</div>
+<div id="paso-5-varianza" class="section level3 hasAnchor">
+<h3>Paso 5 — Varianza<a href="problema-07.html#paso-5-varianza" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago:</strong> restar el cuadrado de la media al segundo momento.<br />
+<strong>Por qué:</strong> definición de varianza.<br />
+<strong>Fórmula:</strong> <span class="math inline">\(\operatorname{Var}(Y)=E[Y^2]-(E[Y])^2\)</span>.<br />
+<strong>Sustitución y álgebra:</strong><br />
+<span class="math display">\[  
+\operatorname{Var}(Y)=5.58-(2.124)^2=5.58-4.511376.  
+\]</span><br />
+<span class="math display">\[  
+\boxed{\operatorname{Var}[\min[K_x,3]] = 1.068624 \approx 1.07}  
+\]</span><br />
+<strong>Interpretación:</strong> la desviación estándar es <span class="math inline">\(\sqrt{1.0686}\approx1.03\)</span> años, una dispersión razonable para una variable acotada en <span class="math inline">\([0,3]\)</span>.</p>
+<hr />
+</div>
+</div>
+<div id="verificación-e-interpretación-del-resultado-4" class="section level2 hasAnchor">
+<h2>6. Verificación e interpretación del resultado<a href="problema-07.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-4" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li><strong>Magnitud:</strong> <span class="math inline">\(Y\in\{0,1,2,3\}\)</span>, de modo que su varianza está acotada por la varianza máxima de una variable en un rango de amplitud 3 (a lo sumo <span class="math inline">\((3/2)^2=2.25\)</span>). Nuestro <span class="math inline">\(1.07\)</span> cae cómodamente dentro. ✓<br />
+</li>
+<li><strong>Signo:</strong> varianza positiva. ✓<br />
+</li>
+<li><strong>Consistencia de métodos:</strong> Método 1 (pmf directa) y Método 2 (sumatorias del formulario) coinciden en <span class="math inline">\(E[Y]=2.124\)</span> y <span class="math inline">\(E[Y^2]=5.58\)</span>. ✓<br />
+</li>
+<li><strong>Coincidencia MCQ:</strong> <span class="math inline">\(1.0686\)</span> coincide con <strong>B) 1.07</strong>.</li>
+</ul>
+<p><strong>Descarte de distractoras (por qué son trampas):</strong></p>
+<ul>
+<li><strong>D) 2.12</strong> = <span class="math inline">\(E[\min[K_x,3]]=2.124\)</span>. Trampa clásica: reportar la <strong>media</strong> en lugar de la varianza. Muy tentadora porque el número aparece “limpio” a mitad del cálculo.<br />
+</li>
+<li><strong>E) 5.58</strong> = <span class="math inline">\(E[\min[K_x,3]^2]\)</span>. Es el <strong>segundo momento crudo</strong>; el error es <strong>olvidar restar</strong> <span class="math inline">\((E[Y])^2\)</span>.<br />
+</li>
+<li><strong>C) 1.20</strong> proviene de <strong>redondear la media demasiado pronto</strong> (usar <span class="math inline">\(E[Y]\approx2.09\)</span>–<span class="math inline">\(2.1\)</span>: p. ej. <span class="math inline">\(5.58-2.1^2=1.17\approx1.2\)</span>). Recordatorio de no redondear intermedios.<br />
+</li>
+<li><strong>A) 0.80</strong> corresponde a un <strong>error de armado de la pmf</strong> (típicamente asignar mal la probabilidad terminal <span class="math inline">\(P(Y=3)\)</span> o tratar los <span class="math inline">\(q\)</span>’s como si fueran directamente la pmf), lo que reduce artificialmente la varianza.</li>
+</ul>
+<p><strong>Interpretación final:</strong> de los 3 años de “ventana”, <span class="math inline">\((x)\)</span> vive en promedio 2.12, con una variabilidad de aproximadamente <span class="math inline">\(\pm 1.03\)</span> años alrededor de esa media.</p>
+<hr />
+</div>
+<div id="conexión-conceptual-6" class="section level2 hasAnchor">
+<h2>7. Conexión conceptual<a href="problema-07.html#conexi%C3%B3n-conceptual-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Este problema es el <strong>puente entre Topic 8 (mortalidad) y Topic 9 (valores presentes)</strong>: la misma variable <span class="math inline">\(\min[K_x,n]\)</span> que aquí produce <span class="math inline">\(e_{x:\overline{n|}}\)</span> es la que cuenta los pagos de una <strong>anualidad temporal</strong> o define la duración de un <strong>seguro/dotal a plazo</strong>. Dominar <span class="math inline">\(E\)</span> y <span class="math inline">\(\operatorname{Var}\)</span> de <span class="math inline">\(K_x\)</span> (y de su versión truncada) es prerrequisito para calcular varianzas de <span class="math inline">\(\ddot{a}_{x:\overline{n|}}\)</span> y <span class="math inline">\(A_{x:\overline{n|}}\)</span>.</p>
+<p><strong>Qué cambiaría el método:</strong> si en vez de <span class="math inline">\(\min[K_x,3]\)</span> pidieran <span class="math inline">\(\operatorname{Var}(K_x)\)</span> <strong>sin truncar</strong>, habría que sumar sobre toda la cola <span class="math inline">\(k=0,\ldots,9\)</span> (aquí la mortalidad llega a <span class="math inline">\(q_{x+9}=1\)</span>, así que <span class="math inline">\(K_x\le 9\)</span>). Si introdujeran una <strong>tasa de interés</strong> y pidieran el valor presente de una anualidad, ya no bastaría con momentos de <span class="math inline">\(K_x\)</span>: habría que trabajar con la variable descontada <span class="math inline">\(\ddot{a}_{\overline{\min(K+1,n)|}}\)</span> y usar la relación <span class="math inline">\(\operatorname{Var}(Y)=\dfrac{{}^2A - A^2}{d^2}\)</span>.</p>
+<p><strong>Problema afín del syllabus:</strong> cualquier ejercicio que pida <span class="math inline">\(\operatorname{Var}(\ddot{a}_{\overline{K+1|}})\)</span> o la varianza de un seguro temporal usando <span class="math inline">\({}^2A_{x:\overline{n|}}\)</span> refuerza exactamente esta mecánica de “segundo momento menos media al cuadrado”.</p>
+<hr />
+</div>
+<div id="errores-comunes-con-explicación-del-porqué-2" class="section level2 hasAnchor">
+<h2>8. Errores comunes (con explicación del porqué)<a href="problema-07.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li><strong>Reportar la media en vez de la varianza (→ 2.12).</strong> Muy atractivo porque <span class="math inline">\(E[Y]=2.124\)</span> aparece como paso intermedio “redondo”. <em>Evítalo</em> leyendo con cuidado que piden <span class="math inline">\(\operatorname{Var}\)</span>, no <span class="math inline">\(E\)</span>.<br />
+</li>
+<li><strong>Olvidar restar <span class="math inline">\((E[Y])^2\)</span> (→ 5.58).</strong> La confusión nace de que <span class="math inline">\(E[Y^2]\)</span> suele llamarse “el segundo momento” y uno cree haber terminado. <em>Evítalo</em> recordando el mantra <span class="math inline">\(\operatorname{Var}=E[Y^2]-(E[Y])^2\)</span> y verificando que la varianza debe ser <strong>menor</strong> que el segundo momento.<br />
+</li>
+<li><strong>No truncar bien: usar <span class="math inline">\(P(Y=3)={}_3p_x\,q_{x+3}\)</span> en lugar de <span class="math inline">\({}_3p_x\)</span>.</strong> El tope <span class="math inline">\(\min[\cdot,3]\)</span> acumula <strong>toda</strong> la cola <span class="math inline">\(K_x\ge3\)</span> en el valor 3, no solo la muerte del año 3. <em>Señal de alarma:</em> si las probabilidades no suman 1, casi seguro cometiste este error.<br />
+</li>
+<li><strong>Redondear la media antes de elevarla al cuadrado (→ ~1.20).</strong> Un error de <span class="math inline">\(0.02\)</span> en <span class="math inline">\(E[Y]\)</span> se amplifica al cuadrar. <em>Evítalo</em> conservando 5–6 cifras hasta el paso final.<br />
+</li>
+<li><strong>Error de notación: confundir <span class="math inline">\(q_{x+k}\)</span> con <span class="math inline">\({}_{k|}q_x\)</span>.</strong> El enunciado da la mortalidad <strong>condicional del año</strong> <span class="math inline">\(q_{x+k}\)</span> (denominador = vivos a la edad <span class="math inline">\(x+k\)</span>), <strong>no</strong> la probabilidad diferida <span class="math inline">\({}_{k|}q_x\)</span> (denominador = vivos a la edad <span class="math inline">\(x\)</span>). Usar <span class="math inline">\(q_{x+k}\)</span> directamente como pmf (<span class="math inline">\(0.1,0.2,0.3,\ldots\)</span>) da una distribución que ni siquiera suma 1 — es el origen típico del distractor A.</li>
+</ul>
+<hr />
+</div>
+<div id="respuesta-final-6" class="section level2 hasAnchor">
+<h2>9. Respuesta final<a href="problema-07.html#respuesta-final-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><span class="math display">\[\operatorname{Var}\bigl[\min[K_x,3]\bigr]=5.58-2.124^2=1.0686\ \Longrightarrow\ \textbf{B) 1.07}\]</span></p>
+<p><strong>Takeaway:</strong> para la varianza de una vida curtate <strong>limitada</strong>, arma la pmf sobre <span class="math inline">\(\{0,\ldots,n\}\)</span> poniendo <strong>toda</strong> la cola en el tope (<span class="math inline">\(P(Y=n)={}_np_x\)</span>), y aplica <span class="math inline">\(\operatorname{Var}=E[Y^2]-(E[Y])^2\)</span>. Atajo de examen: <span class="math inline">\(E[Y]=\sum_{k=1}^{n}{}_kp_x\)</span> y <span class="math inline">\(E[Y^2]=\sum_{k=1}^{n}(2k-1)\,{}_kp_x\)</span>.</p>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="problema-06.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="problema-08.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": null,
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  },
+  "themes": {
+    "theme": "united",
+    "edit": null,
+    "history": null
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>
